@@ -2,6 +2,7 @@ This wiki lists all the supported (✅) and unsupported (❌) item variants. At 
 
 # Unique items
 - ✅ All unique jewels based on base jewel type
+- ✅ All relic uniques
 - ✅ Tombfist
 - ✅ Shroud of the Lightless
 - ✅ Bubonic Trail
@@ -30,6 +31,8 @@ Quality values higher than +16% are brought more into line. For example, if you 
   - ✅ All level and corruption variants
 - Portal/Detonate Mines
   - ✅ These are always considered to be level 1, quality will be ignored
+- Vaal gems
+  - ❌ Vaal gems currently default to the non Vaal gem, this was an oversight an will be fixed in the next release.
 
 # Maps
 Legacy maps will most likely not be supported in the future. If you're playing temporary leagues this shouldn't bother you at all. I'm sorry, Standard hoarders.

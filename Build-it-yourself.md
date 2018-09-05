@@ -6,21 +6,6 @@ This wiki explains how you can build the app installers yourself or start the ap
   - [node-gyp](https://github.com/nodejs/node-gyp)
 - [Python 3.6](https://www.python.org/downloads/release/python-360/) (*Windows only*)
 
-# Linux
-### Instructions
-1. **Clone the repository**    
-`git clone https://github.com/klayveR/xenontrade.git`
-
-2. **Install dependencies**    
-`npm install`
-
-5. **Build executables**     
-`npm run dist`
-
-The executables will be created in the `dist` directory. You can change targets by editing the `build.linux.target` property in `package.json`.
-
-If you don't want to create an executable, you can simply run the app with `npm start` after cloning the repository.
-
 # Windows
 ### Instructions
 1. **Clone the repository**    
@@ -57,3 +42,18 @@ Please note that these executables can not be created on a Linux system, this pr
 The executables will be created in the `dist` directory in the Python script directory.
 
 4. **Copy the executables you created into the `src/resource/executables` directory**
+
+# Linux
+### Instructions
+1. **Clone the repository**    
+`git clone https://github.com/klayveR/xenontrade.git`
+
+2. **Install dependencies**    
+`npm install`
+
+5. **Build executables**     
+`npm run dist`
+
+The executables will be created in the `dist` directory. You can change targets by editing the `build.linux.target` property in `package.json`.
+
+If you don't want to create an executable, you can simply run the app with `npm start` after cloning the repository.

@@ -14,12 +14,12 @@ This wiki explains how you can build the app installers yourself or start the ap
 2. **Install dependencies**    
 `npm install`
 
-3. (optional) you can now [create the executables dependencies](#create-executable-dependencies) found in `src/resource/executables`
+3. (optional) You can now [create the executables dependencies](#create-executable-dependencies) found in `src/resource/executables`
 
 5. **Build executable**     
 `npm run dist-win`
 
-The executable will be created in the `dist/` directory.
+The executable will be created in the `dist` directory.
 
 If you don't want to create an executable, you can simply run the app with `npm start` after cloning the repository.
 

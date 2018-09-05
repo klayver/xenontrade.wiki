@@ -26,10 +26,10 @@ Quality values higher than +16% are brought more into line. For example, if you 
   - ✅ Level 21 Quality +20% *corrupted*
   - ✅ Level 21 Quality +23% *corrupted*
   - ✅ Level 1 Quality +20%
-  - Empower/Enhance/Enlighten
-    - ✅ All level and corruption variants
-  - Portal/Detonate Mines
-    - ✅ These are always considered to be level 1, quality will be ignored
+- Empower/Enhance/Enlighten
+  - ✅ All level and corruption variants
+- Portal/Detonate Mines
+  - ✅ These are always considered to be level 1, quality will be ignored
 
 # Maps
 Legacy maps will most likely not be supported in the future. If you're playing temporary leagues this shouldn't bother you at all. I'm sorry, Standard hoarders.

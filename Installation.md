@@ -1,6 +1,7 @@
 # Windows
-Download the latest `.exe` release from the [release page](https://github.com/klayveR/xenontrade/releases).    
-Currently, this app is _portable_, therefore no installation is required. Simply double-click the `.exe` file to start XenonTrade.
+Download the latest `.exe` release from the [release page](https://github.com/klayveR/xenontrade/releases).
+
+This app is portable, therefore no installation is required. Simply double-click the file you downloaded to start XenonTrade.
 
 # Linux
 Download the latest release from the [release page](https://github.com/klayveR/xenontrade/releases) for your distribution.

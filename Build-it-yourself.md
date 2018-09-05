@@ -14,7 +14,7 @@ This wiki explains how you can build the app installers yourself or start the ap
 2. **Install dependencies**    
 `npm install`
 
-3. (optional) You can now [create the executables dependencies](#create-executable-dependencies) found in `src/resource/executables`
+3. (optional) You can now [create the executable dependencies](#create-executable-dependencies) found in `src/resource/executables`
 
 5. **Build executable**     
 `npm run dist-win`

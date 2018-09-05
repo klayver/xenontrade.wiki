@@ -1,22 +1,27 @@
+# Windows
+Download the latest `.exe` release from the [release page](https://github.com/klayveR/xenontrade/releases).    
+Currently, this app is _portable_, therefore no installation is required. Simply double-click the `.exe` file to start XenonTrade.
+
+# Linux
 Download the latest release from the [release page](https://github.com/klayveR/xenontrade/releases) for your distribution.
 
-# Install dependencies
+## Install dependencies
 It is strongly recommended to install the following dependencies for your operating system. XenonTrade works without them, but it will not include some convenient features.
 
-## [xdotool](https://www.semicomplete.com/projects/xdotool/)
+### [xdotool](https://www.semicomplete.com/projects/xdotool/)
 Platform | Install Method
 :---:|:---:
 Debian and Ubuntu | apt-get install xdotool
 Fedora | dnf install xdotool
 Source Code | [GitHub](https://github.com/jordansissel/xdotool/releases)
 
-# Debian and Ubuntu
+## Debian and Ubuntu
 Either install via a GUI installer (such as [Eddy](https://github.com/donadigo/eddy)) or install via command line:    
 `sudo dpkg -i XenonTrade_<version>_amd64.deb`
 
-# Fedora
+## Fedora
 Install via command line:    
 `sudo dnf install XenonTrade-<version>.x86_64.rpm`
 
-# AppImage
+## AppImage
 AppImages run without installing them. Learn more about AppImages [here](https://appimage.org/).

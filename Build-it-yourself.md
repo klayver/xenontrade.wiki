@@ -37,8 +37,8 @@ Please note that these executables can not be created on a Linux system, this pr
 `cd C:\Users\<user>\AppData\Local\Programs\Python\Python3.6\Scripts`
 
 3. **Create executables for each python script found in `src/resource/python`**    
-`pyinstaller <path-to-focus-window-script>`    
-`pyinstaller <path-to-window-change-listener-script>`    
+`pyinstaller <path-to-focus-window-script> --onefile`    
+`pyinstaller <path-to-window-change-listener-script> --onefile`    
 The executables will be created in the `dist` directory in the Python script directory.
 
 4. **Copy the executables you created into the `src/resource/executables` directory**

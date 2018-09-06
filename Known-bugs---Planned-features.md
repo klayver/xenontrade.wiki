@@ -1,0 +1,24 @@
+If you think you found a bug, please [submit an issue](https://github.com/klayveR/xenontrade/issues).
+
+# Planned for next release
+- Clean up parts of the design and design code base
+  - ✅ Make text a little easier to read
+  - Overhaul settings menu
+- ✅ Remove the trend button and show trend by default in a non-intrusive way
+- ✅ Limit the height of the window and add a scroll bar
+- Add a close all button
+- Ability to click on the timeout of an entry to stop the auto close countdown
+- Settings
+  - Disable/enable options for most of the settings
+  - Auto close threshold: Don't auto close an entry when the item is worth more than x Chaos Orbs
+  - Set window height limit
+
+# Known bugs
+### Windows and Linux
+- After switching to Path of Exile, the app steals focus from Path of Exile for a short time
+
+### Linux
+- On at least one window manager the application moves when it should only be resized downwards
+
+### Windows
+- When the app has no entries, the height of the window is somehow set incorrectly, which causes some empty unused space below the menu bar

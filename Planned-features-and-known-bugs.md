@@ -1,4 +1,4 @@
-If you think you found a bug, please [submit an issue](https://github.com/klayveR/xenontrade/issues).
+If you think you found a bug or want to suggest something for a future release, please [submit an issue](https://github.com/klayveR/xenontrade/issues).
 
 # Planned for next release
 - Clean up parts of the design and design code base

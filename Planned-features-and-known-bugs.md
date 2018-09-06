@@ -4,8 +4,8 @@ If you think you found a bug or want to suggest something for a future release, 
 - Clean up parts of the design and design code base
   - ✅ Make text a little easier to read
   - Overhaul settings menu
-- ✅ Remove the trend button and show trend by default in a non-intrusive way
-- ✅ Limit the height of the window and add a scroll bar
+- ✅ Remove the trend button and show trend by default in a non-intrusive way ([Preview](https://i.imgur.com/uxzy38l.png))
+- ✅ Limit the height of the window and add a scroll bar ([Preview](https://i.imgur.com/LVpvsTh.png), _maximum height is exaggerated_)
 - Add a close all button
 - Ability to click on the timeout of an entry to stop the auto close countdown
 - Settings

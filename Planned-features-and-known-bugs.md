@@ -17,11 +17,11 @@ If you think you found a bug or want to suggest something for a future release, 
   - Set window height limit
 
 # Known bugs
-### Windows and Linux
 - After switching to Path of Exile, the app steals focus from Path of Exile for a short time
+- When a gem variant could not be found, it gets data for a completely different variant instead of defaulting to level 20
 
-### Linux
+### Linux only
 - On at least one window manager the application moves when it should only be resized downwards
 
-### Windows
+### Windows only
 - When the app has no entries, the height of the window is somehow set incorrectly, which causes some empty unused space below the menu bar

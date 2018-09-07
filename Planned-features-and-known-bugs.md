@@ -8,8 +8,8 @@ If you think you found a bug or want to suggest something for a future release, 
 - ✅ Limit the height of the window and add a scroll bar ([Preview](https://i.imgur.com/LVpvsTh.png), _maximum height is exaggerated_)
 - Show an indicator if correct variant could not be retrieved from poe.ninja
 - Add link on an entry that leads to the search on poe.trade and other trade sites
-- Add a close all button
-- Ability to click on the timeout of an entry to stop the auto close countdown
+- ✅ Add a close all button
+- ✅ Ability to click on the timeout of an entry to stop the auto close countdown
 - Settings
   - Disable/enable options for most of the settings
   - Auto close threshold: Don't auto close an entry when the item is worth more than x Chaos Orbs

@@ -1,7 +1,7 @@
 If you think you found a bug or want to suggest something for a future release, please [submit an issue](https://github.com/klayveR/xenontrade/issues).
 
 # Planned for next release
-- Clean up parts of the design and design code base
+- Clean up parts of the design and design css/html
   - ✅ Make text a little easier to read
   - Overhaul settings menu
 - ✅ Remove the trend button and show trend by default in a non-intrusive way ([Preview](https://i.imgur.com/uxzy38l.png))

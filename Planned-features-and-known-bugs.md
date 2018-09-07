@@ -11,7 +11,7 @@ If you think you found a bug or want to suggest something for a future release, 
 - ✅ Add a close all button
 - ✅ Ability to click on the timeout of an entry to stop the auto close countdown
 - Rework item variant detection to make detecting items like Atziri's Splendour easier
-- ✅ Fix a bug that stops the window listener which stops the auto-minimize feature and keeps the window minimized
+- ✅ Fix a bug that crashes the window listener which stops the auto-minimize feature and keeps the window minimized
 - Settings
   - Disable/enable options for most of the settings
   - Auto close threshold: Don't auto close an entry when the item is worth more than x Chaos Orbs

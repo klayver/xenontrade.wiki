@@ -13,7 +13,7 @@ This wiki lists all the supported (✅) and unsupported (❌) item variants. At 
 - ✅ Volkuur's Guidance
 - ✅ Impresence
 - ✅ Doryani's Invitation
-- ✅ Atziri's Splendour *(since v0.1.0-beta.1)*
+- ✅ Atziri's Splendour *(since v0.1.0)*
 
 # Gems
 Quality values higher than +16% are brought more into line. For example, if you own a level 1 quality +18% gem, you'll receive the price for a level 1 +20% gem. This is not the case for +23% quality gems. Levels on the other hand are never brought more into line.
@@ -30,7 +30,7 @@ Quality values higher than +16% are brought more into line. For example, if you 
   - ✅ All level and corruption variants
 - Portal/Detonate Mines
   - ✅ These are always considered to be level 1, quality will be ignored
-- ✅ Vaal gems *(since v0.1.0-beta.1)*
+- ✅ Vaal gems *(since v0.1.0)*
 
 # Maps
 Legacy maps will most likely not be supported in the future. If you're playing temporary leagues this shouldn't bother you at all. I'm sorry, Standard hoarders.

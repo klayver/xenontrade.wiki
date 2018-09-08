@@ -1,9 +1,9 @@
 If you think you found a bug or want to suggest something for a future release, please [submit an issue](https://github.com/klayveR/xenontrade/issues).
 
 # Planned for next release
-- Clean up parts of the design and design css/html
+- ✅ Clean up parts of the design and design css/html
   - ✅ Make text a little easier to read
-  - Overhaul settings menu
+  - ✅ Overhaul settings menu ([Preview](https://i.imgur.com/KqAG5hd.png)
 - ✅ Remove the trend button and show trend by default in a non-intrusive way ([Preview](https://i.imgur.com/uxzy38l.png))
 - ✅ Limit the height of the window and add a scroll bar ([Preview](https://i.imgur.com/LVpvsTh.png), _maximum height is exaggerated_)
 - Show an indicator if correct variant could not be retrieved from poe.ninja
@@ -13,7 +13,7 @@ If you think you found a bug or want to suggest something for a future release, 
 - Rework item variant detection to make detecting items like Atziri's Splendour easier
 - ✅ Fix a bug that crashes the window listener which stops the auto-minimize feature and keeps the window minimized
 - ✅ Force the app to keep its position after a resize
-- Settings
+- Settings functionality
   - Disable/enable options for most of the settings
   - Auto close threshold: Don't auto close an entry when the item is worth more than x Chaos Orbs
   - Set window height limit

@@ -4,7 +4,7 @@ This wiki explains how you can build the app installers yourself or start the ap
 - [Git](https://git-scm.com/)
 - [Node.js](https://nodejs.org/en/)
   - [node-gyp](https://github.com/nodejs/node-gyp)
-- [Python 2.7.15](https://www.python.org/downloads/release/python-2715/) (*Windows only*)
+- [Python 2.7.15](https://www.python.org/downloads/release/python-2715/)
 - [Python 3.6](https://www.python.org/downloads/release/python-360/) (*Windows only*)
 - [Visual Studio 2017 C++ Build tools](https://visualstudio.microsoft.com/downloads/) (*Windows only*)
 

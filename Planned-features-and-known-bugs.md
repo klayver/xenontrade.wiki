@@ -8,6 +8,7 @@ If you think you found a bug or want to suggest something for a future release, 
 - ✅ Limit the height of the window and add a scroll bar ([Preview](https://i.imgur.com/LVpvsTh.png), _maximum height is exaggerated_)
 - Show an indicator if correct variant could not be retrieved from poe.ninja
 - Add link on an entry that leads to the search on poe.trade and other trade sites
+- ✅ Get rid of the focus-window.exe dependency
 - ✅ Add a close all button
 - ✅ Ability to click on the timeout of an entry to stop the auto close countdown
 - ✅ Rework item variant detection to make detecting items like Atziri's Splendour easier
@@ -28,3 +29,4 @@ If you think you found a bug or want to suggest something for a future release, 
 
 ### Windows only
 - When the app has no entries, the height of the window is somehow set incorrectly, which causes some empty unused space below the menu bar
+  - Update: Unfortunately a [limitation by Windows](https://github.com/electron/electron/issues/7539), therefore unfixable 

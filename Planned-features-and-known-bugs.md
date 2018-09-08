@@ -13,10 +13,10 @@ If you think you found a bug or want to suggest something for a future release, 
 - Rework item variant detection to make detecting items like Atziri's Splendour easier
 - ✅ Fix a bug that crashes the window listener which stops the auto-minimize feature and keeps the window minimized
 - ✅ Force the app to keep its position after a resize
-- Settings functionality
-  - Disable/enable options for most of the settings
-  - Auto close threshold: Don't auto close an entry when the item is worth more than x Chaos Orbs
-  - Set window height limit
+- ✅ Settings functionality
+  - ✅ Disable/enable options for most of the settings
+  - ✅ Auto close threshold: Don't auto close an entry when the item is worth more than x Chaos Orbs
+  - ✅ Set window height limit
 
 # Known bugs
 - After switching to Path of Exile, the app steals focus from Path of Exile for a short time

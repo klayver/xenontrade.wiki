@@ -3,7 +3,7 @@ If you think you found a bug or want to suggest something for a future release, 
 # Planned for next release
 - ✅ Clean up parts of the design and design css/html
   - ✅ Make text a little easier to read
-  - ✅ Overhaul settings menu ([Preview](https://i.imgur.com/KqAG5hd.png)
+  - ✅ Overhaul settings menu ([Preview](https://i.imgur.com/KqAG5hd.png))
 - ✅ Remove the trend button and show trend by default in a non-intrusive way ([Preview](https://i.imgur.com/uxzy38l.png))
 - ✅ Limit the height of the window and add a scroll bar ([Preview](https://i.imgur.com/LVpvsTh.png), _maximum height is exaggerated_)
 - Show an indicator if correct variant could not be retrieved from poe.ninja

@@ -14,7 +14,8 @@ This wiki explains how you can build the app installers yourself or start the ap
 
 2. **Install dependencies**    
 `npm install`    
-If Python 2.7.15 can't be found by node-gyp, try `npm config set python "c:\Python27\python.exe"`
+If Python 2.7.15 can't be found by node-gyp, try    
+`npm config set python "c:\Python27\python.exe"`
 
 5. **Build executable**     
 `npm run dist-win`

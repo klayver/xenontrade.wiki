@@ -3,9 +3,9 @@ If you think you found a bug or want to suggest something for a future release, 
 # Planned for next release
 - Show an indicator if correct variant could not be retrieved from poe.ninja
 - Add link on an entry that leads to the search on poe.trade and other trade sites
+- Add always-on-top as an option in the settings menu
 
 # Known bugs
-- After switching to Path of Exile, the app steals focus from Path of Exile for a short time
 - When a gem variant could not be found, it gets data for a completely different variant instead of defaulting to level 20
 
 ### Linux only
@@ -15,4 +15,3 @@ If you think you found a bug or want to suggest something for a future release, 
 ### Windows only
 - When the app has no entries, the height of the window is set incorrectly, which causes some empty unused space below the menu bar
   - _Unfortunately a [limitation by Windows](https://github.com/electron/electron/issues/7539), therefore unfixable for the current design. I'll think about solutions on how to solve this._
-- Some parts of the UI may look slightly misaligned

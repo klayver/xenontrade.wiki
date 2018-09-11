@@ -14,4 +14,4 @@ If you think you found a bug or want to suggest something for a future release, 
 
 ### Windows only
 - When the app has no entries, the height of the window is set incorrectly, which causes some empty unused space below the menu bar
-  - _Unfortunately a [limitation by Windows](https://github.com/electron/electron/issues/7539), therefore unfixable for the current design. I'll think about solutions on how to solve this._
+  - _Unfortunately a [limitation by Windows](https://github.com/electron/electron/issues/7539), therefore unfixable for the current design. I'll think about solutions on how to use the space in a clever way._

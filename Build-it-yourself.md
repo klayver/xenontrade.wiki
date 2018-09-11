@@ -24,11 +24,6 @@ The executable will be created in the `dist` directory.
 
 If you don't want to create an executable, you can simply run the app with `npm start` after cloning the repository.
 
-## Create executable dependencies
-The Windows version of XenonTrade relies on the executables found in `src/resource/executables`. Those are Python scripts packaged into an executable. This is done so users don't have to install Python on their systems in order to run this app properly. 
-
-Please note that these executables can not be created on a Linux system, this process only works on Windows.
-
 # Linux
 ### Instructions
 1. **Clone the repository**    

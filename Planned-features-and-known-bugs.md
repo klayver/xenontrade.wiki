@@ -1,6 +1,6 @@
 If you think you found a bug or want to suggest something for a future release, please [submit an issue](https://github.com/klayveR/xenontrade/issues).
 
-# Planned for next release
+# Planned
 - Show an indicator if correct variant could not be retrieved from poe.ninja
 - Add link on an entry that leads to the search on poe.trade and other trade sites
 - Add always-on-top as an option in the settings menu

@@ -11,4 +11,5 @@ Icon | Currency function | Item function
 :---:|---|---
 ![](https://i.imgur.com/hU8xLZg.png) | Expands a currency entry and shows what you can receive for your whole currency stack. If the switch button is pressed, you can compare the actual price you'd have to pay for your currency to the calculated price based on how much you'd receive | 
 ![](https://i.imgur.com/FAIMvI9.png) | Switches between how much you receive for the currency and how much you have to pay for the currency | Switch between Chaos Orb value and Exalted Orb value
+![](https://i.imgur.com/gfyBkQs.png) | | Open rare item on [poeprices.info](https://poeprices.info/)
 ![](https://i.imgur.com/BlHvwQ2.png) | Cancel auto-close | Cancel auto-close

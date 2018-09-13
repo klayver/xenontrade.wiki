@@ -4,13 +4,17 @@
 - The app automatically loads the currently active main non-SSF leagues
 
 ### Price check
-- Get the price of your item straight from [poe.ninja](https://poe.ninja/) by hovering over it and pressing `CTRL+C`
+- Press `CTRL+C` while hovering over an item to price check it
+- **[poeprices.info](https://poeprices.info/) integration**, get price predictions for your rare items
+	- Prediction explanation by clicking the expand button
+	- Easy way of leaving feedback for the predicted price
+- **[poe.ninja](https://poe.ninja/) integration**, get the price of non-rare items
 	- Supports uniques, currencies, fragments, resonators, fossils, divination cards, prophecies, essences, gems and maps
 	- Unique item variants (e.g. Atziri's Splendour) are automatically detected
 	- Gem level and quality is taken into consideration as best as possible
-- Quick access to the price trend graph and price confidence levels
-- Switch between Chaos Orb and Exalted Orb price for items valued over 1 Exalted Orb
-- Easily get the value of your whole currency stack by clicking the expand button
+	- Quick access to the price trend graph and price confidence levels
+	- Switch between Chaos Orb and Exalted Orb price for items valued over 1 Exalted Orb
+	- Easily get the value of your whole currency stack by clicking the expand button
 - Price check entries can automatically be closed after a configurable amount of time
 	- To override the auto-close feature for valuable items you can set a value threshold
 	- Auto-close can be cancelled by clicking on the countdown timer

@@ -15,3 +15,4 @@ If you think you found a bug or want to suggest something for a future release, 
 
 ### Windows only
 - When both `Always focus Path of Exile` and `Automatically minimize` are enabled, the app can sometimes flicker in and out a couple times before finally staying in place on some configurations
+- Updating poe.ninja or XenonTrade fail with the error `socket hang up`

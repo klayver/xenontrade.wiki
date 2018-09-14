@@ -14,7 +14,7 @@ _Required to focus Path of Exile and properly set XenonTrade always on top_
 
 Platform | Install Method
 :---:|:---:
-Debian and Ubuntu | sudo apt-get install wmctrl 
+Debian and Ubuntu | `sudo apt-get install wmctrl`
 
 ## AppImage
 AppImages run without installing them. Simply double click it and enjoy! If an update is available, you can update XenonTrade from inside the app.

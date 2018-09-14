@@ -14,4 +14,4 @@ If you think you found a bug or want to suggest something for a future release, 
   - _Should be fixed in 0.1.0, awaiting feedback_
 
 ### Windows only
-- When both `Always focus Path of Exile` and `Auto-minimize` are enabled, the app can sometimes flicker in and out a couple times before finally staying in place on some configurations
+- When both `Always focus Path of Exile` and `Automatically minimize` are enabled, the app can sometimes flicker in and out a couple times before finally staying in place on some configurations

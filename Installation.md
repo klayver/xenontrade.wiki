@@ -1,7 +1,7 @@
 # Windows
-Download the latest `.exe` release from the [release page](https://github.com/klayveR/xenontrade/releases).
+Download the latest setup `.exe` release from the [release page](https://github.com/klayveR/xenontrade/releases).
 
-This app is portable, therefore no installation is required. Simply double-click the file you downloaded to start XenonTrade.
+The setup `.exe` is a one-click installer, which will install XenonTrade on your system once you execute it. XenonTrade will automatically start after installation. If an update is available, you can update XenonTrade from inside the app.
 
 # Linux
 Download the latest release from the [release page](https://github.com/klayveR/xenontrade/releases) for your distribution.
@@ -19,5 +19,6 @@ Fedora | dnf install xdotool
 Source Code | [GitHub](https://github.com/jordansissel/xdotool/releases)
 
 ## AppImage
-AppImages run without installing them. Simply double click it and enjoy!
+AppImages run without installing them. Simply double click it and enjoy! If an update is available, you can update XenonTrade from inside the app.
+
 Learn more about AppImages [here](https://appimage.org/).

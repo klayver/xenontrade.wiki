@@ -11,7 +11,3 @@ If you think you found a bug or want to suggest something for a future release, 
 ### Linux only
 - On at least one window manager the application moves when it should only be resized downwards
   - _Should be fixed in 0.1.0, awaiting feedback_
-
-### Windows only
-- When the app has no entries, the height of the window is set incorrectly, which causes some empty unused space below the menu bar
-  - _Unfortunately a [limitation by Windows](https://github.com/electron/electron/issues/7539), therefore unfixable for the current design. I'll think about solutions on how to use the space in a clever way._

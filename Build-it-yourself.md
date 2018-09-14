@@ -5,7 +5,7 @@ This wiki explains how you can build the app installers yourself or start the ap
 - [Node.js](https://nodejs.org/en/) (*tested with v8.11.4*)
   - [node-gyp](https://github.com/nodejs/node-gyp)
 - [Python 2.7.15](https://www.python.org/downloads/release/python-2715/)
-- [Visual Studio 2017 C++ Build tools](https://visualstudio.microsoft.com/downloads/) (*Windows only*)
+- [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/downloads/) (*Windows only*)
 
 # Windows
 ### Instructions

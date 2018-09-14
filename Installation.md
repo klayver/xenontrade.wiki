@@ -9,14 +9,13 @@ Download the latest `.AppImage` release from the [release page](https://github.c
 ## Install dependencies
 It is strongly recommended to install the following dependencies for your operating system. XenonTrade works without them, but it will not include some convenient features.
 
-### [xdotool](https://www.semicomplete.com/projects/xdotool/) 
-_Required to focus Path of Exile_
+### [wmctrl](https://www.semicomplete.com/projects/xdotool/) 
+_Required to focus Path of Exile and properly set XenonTrade always on top_
 
 Platform | Install Method
 :---:|:---:
-Debian and Ubuntu | apt-get install xdotool
-Fedora | dnf install xdotool
-Source Code | [GitHub](https://github.com/jordansissel/xdotool/releases)
+Debian and Ubuntu | sudo apt-get install wmctrl 
+Download | [wmctrl](http://tripie.sweb.cz/utils/wmctrl/)
 
 ## AppImage
 AppImages run without installing them. Simply double click it and enjoy! If an update is available, you can update XenonTrade from inside the app.

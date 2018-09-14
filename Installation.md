@@ -18,13 +18,6 @@ Debian and Ubuntu | apt-get install xdotool
 Fedora | dnf install xdotool
 Source Code | [GitHub](https://github.com/jordansissel/xdotool/releases)
 
-## Debian and Ubuntu
-Either install via a GUI installer (such as [Eddy](https://github.com/donadigo/eddy)) or install via command line:    
-`sudo dpkg -i XenonTrade_<version>_amd64.deb`
-
-## Fedora
-Install via command line:    
-`sudo dnf install XenonTrade-<version>.x86_64.rpm`
-
 ## AppImage
-AppImages run without installing them. Learn more about AppImages [here](https://appimage.org/).
+AppImages run without installing them. Simply double click it and enjoy!
+Learn more about AppImages [here](https://appimage.org/).

@@ -2,7 +2,7 @@ This wiki explains how you can build the app installers yourself or start the ap
 
 # Requirements
 - [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en/)
+- [Node.js](https://nodejs.org/en/) (*tested with v8.11.4*)
   - [node-gyp](https://github.com/nodejs/node-gyp)
 - [Python 2.7.15](https://www.python.org/downloads/release/python-2715/)
 - [Visual Studio 2017 C++ Build tools](https://visualstudio.microsoft.com/downloads/) (*Windows only*)
@@ -20,7 +20,7 @@ If Python 2.7.15 can't be found by node-gyp, try
 5. **Build executable**     
 `npm run dist-win`
 
-The executable will be created in the `dist` directory.
+The setup executable will be created in the `dist` directory.
 
 If you don't want to create an executable, you can simply run the app with `npm start` after cloning the repository.
 
@@ -33,8 +33,8 @@ If you don't want to create an executable, you can simply run the app with `npm 
 `npm install`
 
 3. **Build executables**     
-`npm run dist`
+`npm run dist-linux`
 
-The executables will be created in the `dist` directory. You can change targets by editing the `build.linux.target` property in `package.json`.
+The `.AppImage` will be created in the `dist` directory. You can also package `.deb` and `.rpm` by editing the `build.linux.target` property in `package.json`. Please note that when using a packaged `.deb` or `.rpm`, the auto-update does not function.
 
 If you don't want to create an executable, you can simply run the app with `npm start` after cloning the repository.

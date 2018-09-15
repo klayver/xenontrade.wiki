@@ -4,6 +4,7 @@ Icon | Function
 ![](https://i.imgur.com/7NViTKv.png) | Opens the settings menu
 ![](https://i.imgur.com/T6mCGIP.png) | Fetches the latest data from [poe.ninja](https://poe.ninja/) for the league you selected in the settings menu
 ![](https://i.imgur.com/eNoYAi8.png) | Closes all entries
+![](https://i.imgur.com/arVenZ4.png) | Is displayed when no [poe.ninja](https://poe.ninja/) data is available for the item you checked
 ![](https://i.imgur.com/EJtWmR5.png) | Locks the window position, which means you'll be unable to move the app unless you click this button again
 
 ### Price check

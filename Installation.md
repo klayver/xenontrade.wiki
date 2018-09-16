@@ -3,6 +3,8 @@ Download the latest setup `.exe` release from the [release page](https://github.
 
 The setup `.exe` is a one-click installer, which will install XenonTrade on your system once you execute it. XenonTrade will automatically start after installation. If an update is available, you can update XenonTrade from inside the app.
 
+It is strongly recommended to **run XenonTrade as admin** to avoid common issues.
+
 # Linux
 Download the latest `.AppImage` release from the [release page](https://github.com/klayveR/xenontrade/releases/latest).
 

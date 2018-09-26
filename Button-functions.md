@@ -1,4 +1,4 @@
-### Menu
+# Menu
 Icon | Function
 :---:|---
 ![](https://i.imgur.com/7NViTKv.png) | Opens the settings menu
@@ -12,7 +12,7 @@ Icon | Explanation
 ![](https://i.imgur.com/3P5TaZN.png) | No data available from [poe.ninja](https://poe.ninja/)
 ![](https://i.imgur.com/arVenZ4.png) | Item is unsupported (e.g. Magic items)
 
-### Price check
+# Price check
 You can cancel auto-close on a price check by clicking on the countdown.
 
 Icon | Currency function | Item function

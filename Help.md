@@ -11,9 +11,11 @@
 - ### When trying to price check rare items, I'm receiving a Gateway Timeout error
   This may be an issue on your end, but most of the time it's a communication issue with [poeprices.info](https://poeprices.info). Your best bet is to be patient and try again later.
 
-- ### Where can I find the log file?
-  - On Windows: `%USERPROFILE%\AppData\Roaming\XenonTrade\log.log`
-  - On Linux: `~/.config/XenonTrade/log.log`
+- ### Where can I find the log and config file?
+  - On Windows: `%USERPROFILE%\AppData\Roaming\XenonTrade`
+  - On Linux: `~/.config/XenonTrade`
+
+  You can reset the program by deleting the `XenonTrade` folder. If you want to reset all settings to default, you can delete the `config.json` file.
 
 - ### XenonTrade isn't showing on top of Path of Exile _(Linux)_
   This seems to be an [issue](https://github.com/electron/electron/issues/12445) that some users experience with Electron apps on Linux. You can try to execute the following command while Path of Exile is running to set Path of Exile below other windows:

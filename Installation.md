@@ -1,9 +1,9 @@
-## Windows
+# Windows
 [Download](https://github.com/klayveR/xenontrade/releases/latest) the latest setup `.exe` file.
 
 _It is strongly recommended to run XenonTrade as admin to avoid common issues._
 
-## Linux
+# Linux
 [Download](https://github.com/klayveR/xenontrade/releases/latest) the latest `.AppImage` file.
 
 _The AppImage needs to be [made executable](https://discourse.appimage.org/t/how-to-make-an-appimage-executable/80) after download._
